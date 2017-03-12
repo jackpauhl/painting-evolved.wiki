@@ -2,7 +2,7 @@ This guide assumes you have some basic knowledge of painting and provides an ove
 
 This guide is broken into these main sections:
 
-Welcome - Quickstart
+Welcome
 
 How to use this course
 
