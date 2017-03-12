@@ -2,17 +2,15 @@ This guide assumes you have some basic knowledge of painting and provides an ove
 
 This guide is broken into these main sections:
 
-Quickstart
+Welcome - Quickstart
 
-Settings
+How to use this course
 
-Scenes and Sources
+Joining the Community & Getting Support
 
-Filters
+Course Schedule & Content
 
-Studio Mode
-
-Testing/Finishing up
+Finishing up
 
 Resource Links
 ***
